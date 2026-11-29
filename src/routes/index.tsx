@@ -73,14 +73,6 @@ function Nav() {
 function Hero() {
   return (
     <section id="top" className="relative overflow-hidden">
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-[0.35]"
-        style={{
-          background:
-            "radial-gradient(60% 50% at 20% 0%, oklch(0.30 0.08 78 / 0.35), transparent 60%), radial-gradient(50% 40% at 90% 20%, oklch(0.28 0.06 200 / 0.35), transparent 60%)",
-        }}
-      />
       <div className="relative mx-auto max-w-6xl px-5 pb-20 pt-16 sm:px-8 sm:pt-24 md:pb-28 md:pt-32">
         <div className="max-w-3xl">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-xs uppercase tracking-[0.18em] text-muted-foreground">
