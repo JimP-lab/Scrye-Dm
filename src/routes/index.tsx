@@ -74,15 +74,11 @@ function Hero() {
     <section id="top" className="relative overflow-hidden">
       <div className="relative mx-auto max-w-6xl px-5 pb-20 pt-16 sm:px-8 sm:pt-24 md:pb-28 md:pt-32">
         <div className="max-w-3xl">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-xs uppercase tracking-[0.18em] text-muted-foreground">
-            <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--brass)]" />
+          <a href="#waitlist" className="mb-6 block w-fit text-sm text-muted-foreground underline decoration-border underline-offset-4 transition hover:text-foreground">
             Pre-launch · Waitlist open
-          </div>
-          <h1 className="text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-            Session prep is eating the nights{" "}
-            <span className="italic text-[color:var(--brass)]" style={{ fontFamily: "var(--font-display)" }}>
-              you should be playing.
-            </span>
+          </a>
+          <h1 className="text-4xl font-semibold leading-[1.15] sm:text-5xl md:text-6xl lg:text-7xl">
+            Session prep is eating the nights you should be playing.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
             Scrye turns your rough notes — the bullet points you scrawled at lunch — into
@@ -101,17 +97,14 @@ function Hero() {
 function Problem() {
   const pains = [
     {
-      k: "01",
       t: "Foundry has a learning cliff",
       d: "You wanted to run a game. Instead you're four YouTube tabs deep trying to figure out why the token vision isn't working and where compendium imports actually go.",
     },
     {
-      k: "02",
       t: "Encounters and NPCs eat entire evenings",
       d: "One balanced fight, one shopkeeper with a personality, one dungeon room with actual detail — three hours, easy. And that's if the CR math cooperates.",
     },
     {
-      k: "03",
       t: "Prep burnout kills more campaigns than TPKs",
       d: "Nobody's group ended because the villain wasn't menacing enough. They ended because the DM was tired on a Tuesday and cancelled one time too many.",
     },
@@ -120,7 +113,6 @@ function Problem() {
     <section className="border-t border-border/60 bg-[color:var(--ink-2)]/40">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="max-w-2xl">
-          <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">The real problem</p>
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl">
             You didn't sign up to be a full-time content producer.
           </h2>
@@ -128,15 +120,9 @@ function Problem() {
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {pains.map((p) => (
             <div
-              key={p.k}
+              key={p.t}
               className="rounded-2xl border border-border bg-[color:var(--ink)]/60 p-6 transition hover:border-[color:var(--brass)]/40"
             >
-              <div
-                className="mb-4 text-sm font-medium text-[color:var(--brass)]"
-                style={{ fontFamily: "var(--font-mono)" }}
-              >
-                {p.k}
-              </div>
               <h3 className="mb-3 text-xl font-semibold">{p.t}</h3>
               <p className="text-sm leading-relaxed text-muted-foreground">{p.d}</p>
             </div>
@@ -198,7 +184,7 @@ function HowItWorks() {
                   className="overflow-x-auto rounded-xl border border-border bg-[color:var(--ink)]/70 p-5 text-sm leading-relaxed text-[color:var(--ivory)]/90"
                   style={{ fontFamily: "var(--font-mono)" }}
                 >
-                  <span className="mb-3 block text-xs uppercase tracking-[0.2em] text-muted-foreground">
+                  <span className="mb-3 block text-xs text-muted-foreground" style={{ fontFamily: "var(--font-body)" }}>
                     {i === 0 ? "your notes" : i === 1 ? "scrye output" : "foundry package"}
                   </span>
                   {s.sample}
@@ -243,9 +229,6 @@ function Walkthrough() {
     <section className="border-t border-border/60">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="max-w-2xl">
-          <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">
-            A look inside
-          </p>
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl">
             Your writers' room for the whole campaign.
           </h2>
@@ -263,7 +246,6 @@ function Walkthrough() {
               <figcaption className="mt-5 flex items-start gap-4">
                 <span
                   className="text-sm font-medium text-[color:var(--brass)]"
-                  style={{ fontFamily: "var(--font-mono)" }}
                 >
                   {s.n}
                 </span>
@@ -386,26 +368,12 @@ function SourcesPanel() {
           <div className="text-sm font-semibold text-[color:var(--ivory)]">
             Villain backstory
           </div>
-          <span className="rounded-full bg-[color:var(--brass)]/15 px-2 py-0.5 text-[10px] uppercase tracking-wider text-[color:var(--brass)]">
-            canon
-          </span>
         </div>
         <p className="text-xs leading-relaxed text-muted-foreground">
           Lord Vesric wasn't born cruel — the Hollow Crown chose him after his
           sister's death at the siege of Ashfell. He believes he's saving the
           realm. Only Merra knows what the crown really wants.
         </p>
-        <div className="mt-3 flex flex-wrap gap-1.5">
-          {["#vesric", "#hollow-crown", "#ashfell"].map((t) => (
-            <span
-              key={t}
-              className="rounded-full border border-border px-2 py-0.5 text-[10px] text-muted-foreground"
-              style={{ fontFamily: "var(--font-mono)" }}
-            >
-              {t}
-            </span>
-          ))}
-        </div>
       </div>
     </div>
   );
@@ -457,11 +425,7 @@ function GeneratedPanel() {
             Pretends to be the miller. Offers stew. Asks each PC's true name —
             she collects them.
           </p>
-          <div className="mt-3 flex flex-wrap gap-1.5">
-            <Tag>hook</Tag>
-            <Tag>secret</Tag>
-            <Tag>from: villain backstory</Tag>
-          </div>
+          <p className="mt-3 text-xs text-muted-foreground">From: villain backstory</p>
         </div>
         <div className="rounded-lg border border-border bg-[color:var(--ink)]/60 p-4">
           <div className="mb-2 flex items-center justify-between">
@@ -484,24 +448,9 @@ function GeneratedPanel() {
             <li>• Terrain: flour dust, DC 13 Dex to move</li>
             <li>• Retreats via cellar if bloodied</li>
           </ul>
-          <div className="mt-3 flex flex-wrap gap-1.5">
-            <Tag>balanced</Tag>
-            <Tag>tactics</Tag>
-          </div>
         </div>
       </div>
     </div>
-  );
-}
-
-function Tag({ children }: { children: React.ReactNode }) {
-  return (
-    <span
-      className="rounded-full border border-border px-2 py-0.5 text-[10px] text-muted-foreground"
-      style={{ fontFamily: "var(--font-mono)" }}
-    >
-      {children}
-    </span>
   );
 }
 
@@ -529,7 +478,7 @@ function SyncPanel() {
             </div>
           </div>
         </div>
-        <span className="rounded-full bg-[color:var(--brass)]/20 px-2 py-0.5 text-[10px] uppercase tracking-wider text-[color:var(--brass)]">
+        <span className="shrink-0 text-xs text-muted-foreground">
           5 items
         </span>
       </div>
@@ -585,7 +534,6 @@ function Scenarios() {
     <section className="border-t border-border/60 bg-[color:var(--ink-2)]/40">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="max-w-2xl">
-          <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Where this actually helps</p>
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl">
             Moments every DM knows too well.
           </h2>
@@ -598,7 +546,6 @@ function Scenarios() {
             >
               <div
                 className="mb-5 text-xs uppercase tracking-[0.18em] text-muted-foreground"
-                style={{ fontFamily: "var(--font-mono)" }}
               >
                 {it.when}
               </div>
@@ -743,7 +690,6 @@ function Faq() {
   return (
     <section id="faq" className="border-t border-border/60">
       <div className="mx-auto max-w-3xl px-5 py-20 sm:px-8 sm:py-24">
-        <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Fair questions</p>
         <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Before you hand over your notes</h2>
         <div className="mt-10 divide-y divide-border/60 border-y border-border/60">
           {items.map((it) => (
@@ -767,10 +713,7 @@ function Waitlist() {
       <div className="mx-auto flex max-w-3xl flex-col items-center px-5 py-24 text-center sm:px-8 sm:py-32">
         <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Get early access</p>
         <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl">
-          Spend the week thinking about the story,{" "}
-          <span className="italic text-[color:var(--brass)]" style={{ fontFamily: "var(--font-display)" }}>
-            not the stat blocks.
-          </span>
+          Spend the week thinking about the story, not the stat blocks.
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-muted-foreground">
           Early access is invite-only. Waitlist folks get in first, get it free during beta,
