@@ -9,7 +9,6 @@ import {
   Search,
   Shield,
   Skull,
-  Sparkles,
   Swords,
   Users,
   Wand2,
@@ -303,8 +302,7 @@ function MockFrame({ children }: { children: React.ReactNode }) {
 function SignupPanel() {
   return (
     <div className="space-y-4">
-      <div className="flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-muted-foreground">
-        <Sparkles className="h-3.5 w-3.5 text-[color:var(--brass)]" />
+      <div className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
         New campaign
       </div>
       <div>

@@ -4,7 +4,7 @@ Apply the uploaded checklist in order, one numbered change per turn. Preserve ev
 
 - [ ] 1. Hide builder badge — skipped at the user's request; requires editor access on Pro or higher.
 - [x] 2. Remove background blobs and radial glows.
-- [ ] 3. Remove sparkle icons.
+- [x] 3. Remove sparkle icons.
 - [ ] 4. Replace Fraunces headings.
 - [ ] 5. Remove headline accent styling.
 - [ ] 6. Reduce eyebrow labels.
@@ -18,4 +18,4 @@ Apply the uploaded checklist in order, one numbered change per turn. Preserve ev
 - [ ] 14. Reduce repetition while preserving every section and product fact.
 - [ ] 15. Reduce em dashes.
 
-Steps 3–15 are queued for separate changes, not part of step 2.
+Steps 4–15 are queued for separate changes, not part of step 3.
