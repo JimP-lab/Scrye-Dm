@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import productVideo from "@/assets/scrye-product-preview.mp4.asset.json";
+import productPoster from "@/assets/scrye-product-preview-poster.jpg.asset.json";
 import {
   BookOpen,
   Check,
@@ -88,6 +90,22 @@ function Hero() {
           <WaitlistForm idPrefix="hero" placement="hero" />
           <p className="text-sm text-muted-foreground">Built by a DM. Free during beta.</p>
         </div>
+        <figure className="mt-12 max-w-4xl sm:mt-16">
+          <video
+            className="block aspect-video w-full rounded-lg border border-border bg-background object-contain"
+            controls
+            playsInline
+            preload="metadata"
+            poster={productPoster.url}
+            aria-label="Scrye product trailer"
+          >
+            <source src={productVideo.url} type="video/mp4" />
+            <a href={productVideo.url}>Watch the Scrye product trailer</a>
+          </video>
+          <figcaption className="mt-3 text-sm text-muted-foreground">
+            Scrye product trailer · 30 seconds
+          </figcaption>
+        </figure>
       </div>
       <div className="mx-auto max-w-6xl border-t border-border/60 px-5 sm:px-8" />
     </section>

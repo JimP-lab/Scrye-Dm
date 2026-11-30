@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Reference uploaded product videos and their poster images through Lovable Assets JSON pointers, using native video controls without autoplay so playback remains visitor-controlled.

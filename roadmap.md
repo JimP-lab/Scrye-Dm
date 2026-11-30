@@ -14,8 +14,8 @@ Apply the uploaded checklist in order, one numbered change at a time, checking e
 - [x] 10. Turn the announcement pill into a plain waitlist link.
 - [ ] 11. Remove tinted icon tiles.
 - [ ] 12. Remove decorative icons.
-- [ ] 13. Add real product media near the top — requires genuine product media, not a mockup presented as real.
+- [x] 13. Add the user-approved Scrye product trailer near the top, with playback controls and a preview image. Label it as a trailer rather than a live product recording.
 - [ ] 14. Reduce repetition while preserving every section and product fact.
 - [ ] 15. Reduce em dashes.
 
-Continue steps 5–15 sequentially. Step 13 awaits genuine product media from the user.
+Step 13 completed using the uploaded video. Remaining refinements: 11, 12, 14, and 15; step 1 stays skipped.
