@@ -9,11 +9,8 @@ import {
   Folder,
   Plus,
   Search,
-  Shield,
-  Skull,
   Swords,
   Users,
-  Wand2,
 } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -83,9 +80,8 @@ function Hero() {
             Session prep is eating the nights you should be playing.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-            Scrye turns your rough notes — the bullet points you scrawled at lunch — into
-            NPCs, encounters, and scenes you can drop straight into Foundry VTT. No more
-            Thursday-night stat-block panic.
+            Lunch-break bullet points become NPCs, encounters, and scenes for Foundry VTT.
+            No Thursday-night stat-block panic.
           </p>
           <WaitlistForm idPrefix="hero" placement="hero" />
           <p className="text-sm text-muted-foreground">Built by a DM. Free during beta.</p>
@@ -116,15 +112,15 @@ function Problem() {
   const pains = [
     {
       t: "Foundry has a learning cliff",
-      d: "You wanted to run a game. Instead you're four YouTube tabs deep trying to figure out why the token vision isn't working and where compendium imports actually go.",
+      d: "Four YouTube tabs open. Token vision still broken. Where did that compendium import go?",
     },
     {
       t: "Encounters and NPCs eat entire evenings",
-      d: "One balanced fight, one shopkeeper with a personality, one dungeon room with actual detail — three hours, easy. And that's if the CR math cooperates.",
+      d: "A balanced fight, a memorable shopkeeper, a detailed dungeon room: three hours, if the CR math cooperates.",
     },
     {
       t: "Prep burnout kills more campaigns than TPKs",
-      d: "Nobody's group ended because the villain wasn't menacing enough. They ended because the DM was tired on a Tuesday and cancelled one time too many.",
+      d: "Not a weak villain. A tired DM cancelling one Tuesday too many.",
     },
   ];
   return (
@@ -156,19 +152,19 @@ function HowItWorks() {
     {
       n: "1",
       t: "Drop in your rough notes",
-      d: "Bullet points, half-sentences, a rough map sketch described in one line. However you actually take notes.",
+      d: "Bullet points, half-sentences, a map sketch described in one line.",
       sample: "> party arrives at the mill\n> hag pretending to be miller\n> she wants their names",
     },
     {
       n: "2",
       t: "Scrye builds the scene",
-      d: "NPC dialogue hooks, a balanced encounter for your party's level, room descriptions, secret DCs — all in your voice, not GPT-flavored purple prose.",
+      d: "Dialogue hooks, party-level encounters, room descriptions, secret DCs. Your voice, not GPT-flavored purple prose.",
       sample: "NPC · Old Merra (Green Hag, CR 5)\nHook: offers stew, asks each PC's true name\nEncounter: Merra + 2 twig blights",
     },
     {
       n: "3",
       t: "Import straight into Foundry",
-      d: "Actor JSON, scene notes, and journal entries in the format Foundry actually wants. One click, no plugin gymnastics.",
+      d: "Actor JSON, scene notes, journal entries. Foundry's format, one click, no plugin gymnastics.",
       sample: "scrye-export.zip\n  actors/old-merra.json\n  scenes/millhouse.json\n  journals/hooks.md",
     },
   ];
@@ -221,25 +217,25 @@ function Walkthrough() {
     {
       n: "01",
       t: "Sign up & set up your campaign",
-      d: "Name your campaign, pick a system, and hook Scrye up to your Foundry world.",
+      d: "Name it, pick a system, connect your Foundry world.",
       panel: <SignupPanel />,
     },
     {
       n: "02",
       t: "Bring in your sources",
-      d: "Session notes, villain arcs, player backstories, world bible — one place, not seven Discord threads.",
+      d: "Session notes, villain arcs, backstories, world bible. Together, not in seven Discord threads.",
       panel: <SourcesPanel />,
     },
     {
       n: "03",
       t: "Scrye organizes and generates",
-      d: "NPCs, encounters, and scenes — pulled from your canon, ready to run.",
+      d: "Session content drawn from your canon.",
       panel: <GeneratedPanel />,
     },
     {
       n: "04",
       t: "Drop into Foundry, run the table",
-      d: "One sync. Actors, scenes, and journals land in your world. You go play.",
+      d: "Actors, scenes, journals. One sync to your world.",
       panel: <SyncPanel />,
     },
   ];
@@ -251,15 +247,13 @@ function Walkthrough() {
             Your writers' room for the whole campaign.
           </h2>
           <p className="mt-5 max-w-xl text-muted-foreground">
-            You're the showrunner. Scrye keeps the sources, canon, and
-            production notes in order — so your table time is spent playing the
-            story, not managing files.
+            You're the showrunner; Scrye holds the sources, canon, and production notes.
           </p>
         </div>
 
         <div className="mt-14 grid gap-10 md:grid-cols-2 md:gap-x-10 md:gap-y-16">
           {steps.map((s) => (
-            <figure key={s.n} className="flex flex-col">
+            <figure key={s.n} className="flex min-w-0 flex-col">
               <MockFrame>{s.panel}</MockFrame>
               <figcaption className="mt-5 flex items-start gap-4">
                 <span
@@ -267,7 +261,7 @@ function Walkthrough() {
                 >
                   {s.n}
                 </span>
-                <div>
+                <div className="min-w-0">
                   <h3 className="text-lg font-semibold">{s.t}</h3>
                   <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                     {s.d}
@@ -344,10 +338,10 @@ function SignupPanel() {
 function SourcesPanel() {
   const items = [
     { icon: FileText, label: "Session 12 notes.txt", tag: "session" },
-    { icon: Skull, label: "Villain backstory", tag: "canon" },
+    { icon: FileText, label: "Villain backstory", tag: "canon" },
     { icon: Folder, label: "Player backstories/", tag: "4 files" },
     { icon: BookOpen, label: "World bible", tag: "canon" },
-    { icon: FileText, label: "Faction map — Ashfell", tag: "note" },
+    { icon: FileText, label: "Faction map: Ashfell", tag: "note" },
   ];
   return (
     <div className="grid gap-4 sm:grid-cols-[1fr_1.1fr]">
@@ -367,7 +361,7 @@ function SourcesPanel() {
               }`}
             >
               <span className="flex items-center gap-2 truncate">
-                <i.icon className="h-3.5 w-3.5 text-[color:var(--brass)]" />
+                <i.icon className="h-3.5 w-3.5 shrink-0 text-muted-foreground" />
                 <span className="truncate">{i.label}</span>
               </span>
               <span className="shrink-0 text-[10px] uppercase tracking-wider text-muted-foreground">
@@ -388,7 +382,7 @@ function SourcesPanel() {
           </div>
         </div>
         <p className="text-xs leading-relaxed text-muted-foreground">
-          Lord Vesric wasn't born cruel — the Hollow Crown chose him after his
+          Lord Vesric wasn't born cruel. The Hollow Crown chose him after his
           sister's death at the siege of Ashfell. He believes he's saving the
           realm. Only Merra knows what the crown really wants.
         </p>
@@ -410,7 +404,7 @@ function GeneratedPanel() {
           <button
             key={t.label}
             type="button"
-            className={`flex flex-1 items-center justify-center gap-1.5 rounded-md px-3 py-1.5 text-xs ${
+            className={`flex min-w-0 flex-1 items-center justify-center gap-1 rounded-md px-1 py-1.5 text-xs sm:gap-1.5 sm:px-3 ${
               t.active
                 ? "bg-[color:var(--brass)]/15 text-[color:var(--brass)]"
                 : "text-muted-foreground"
@@ -426,9 +420,6 @@ function GeneratedPanel() {
         <div className="rounded-lg border border-border bg-[color:var(--ink)]/60 p-4">
           <div className="mb-2 flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <div className="grid h-8 w-8 place-items-center rounded-full bg-[color:var(--brass)]/15 text-[color:var(--brass)]">
-                <Wand2 className="h-4 w-4" />
-              </div>
               <div>
                 <div className="text-sm font-semibold text-[color:var(--ivory)]">
                   Old Merra
@@ -440,7 +431,7 @@ function GeneratedPanel() {
             </div>
           </div>
           <p className="text-xs leading-relaxed text-muted-foreground">
-            Pretends to be the miller. Offers stew. Asks each PC's true name —
+            Pretends to be the miller. Offers stew. Asks each PC's true name;
             she collects them.
           </p>
           <p className="mt-3 text-xs text-muted-foreground">From: villain backstory</p>
@@ -448,9 +439,6 @@ function GeneratedPanel() {
         <div className="rounded-lg border border-border bg-[color:var(--ink)]/60 p-4">
           <div className="mb-2 flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <div className="grid h-8 w-8 place-items-center rounded-full bg-[color:var(--brass)]/15 text-[color:var(--brass)]">
-                <Shield className="h-4 w-4" />
-              </div>
               <div>
                 <div className="text-sm font-semibold text-[color:var(--ivory)]">
                   The Millhouse Ambush
@@ -484,9 +472,7 @@ function SyncPanel() {
     <div className="space-y-4">
       <div className="flex items-center justify-between rounded-lg border border-[color:var(--brass)]/40 bg-[color:var(--brass)]/10 px-4 py-3">
         <div className="flex items-center gap-3">
-          <div className="grid h-8 w-8 place-items-center rounded-full bg-[color:var(--brass)]/25 text-[color:var(--brass)]">
-            <Check className="h-4 w-4" />
-          </div>
+          <Check className="h-4 w-4 shrink-0 text-muted-foreground" />
           <div>
             <div className="text-sm font-semibold text-[color:var(--ivory)]">
               Synced to Foundry
@@ -519,7 +505,7 @@ function SyncPanel() {
         ))}
       </ul>
       <p className="text-[11px] text-muted-foreground">
-        From here it's just you and the table.
+        Back to the table.
       </p>
     </div>
   );
@@ -529,23 +515,23 @@ function Scenarios() {
   const items = [
     {
       when: "10 minutes before session",
-      before: "Random encounter? Improvise 4 goblins and hope.",
-      after: "Paste the terrain and party level. Get a themed encounter with tactics notes.",
+      before: "Improvise 4 goblins and hope.",
+      after: "Terrain + party level → themed encounter and tactics.",
     },
     {
       when: "Mid-session, unexpectedly",
-      before: "The NPC your players won't stop talking to has one line of prep.",
-      after: "Three dialogue hooks, a secret, and what they want. In under a minute.",
+      before: "One line of prep. Players won't stop talking to them.",
+      after: "Three hooks, a secret, a motive. Under a minute.",
     },
     {
       when: "Dungeon room you forgot to detail",
-      before: '"Uh… it\'s a room. There\'s a table. And a… chair."',
-      after: "Read-aloud description, two interactables, and one thing that might be trapped.",
+      before: '"A room. A table. A… chair."',
+      after: "Read-aloud text, two interactables, one possible trap.",
     },
     {
       when: "Session recap on Sunday",
-      before: "You'll write it tomorrow. You won't write it tomorrow.",
-      after: "Drop your session notes, get a recap your players will actually read.",
+      before: "Tomorrow. Definitely tomorrow.",
+      after: "Session notes → a recap players will read.",
     },
   ];
   return (
@@ -690,19 +676,19 @@ function Faq() {
   const items = [
     {
       q: "Is this going to flatten my story into generic AI mush?",
-      a: "No. Scrye works from your notes and your canon — your villain, your town, your weird running jokes. It drafts; you decide what makes it to the table. You stay the author.",
+      a: "Your notes and canon: your villain, town, running jokes. Scrye drafts; you decide what reaches the table. You stay the author.",
     },
     {
       q: "Do I have to use Foundry?",
-      a: "Foundry VTT is the first target, because importing monsters and journals by hand is the worst part of it. Everything is still readable as plain text if you run on paper.",
+      a: "Foundry VTT comes first: less hand-importing monsters and journals. Everything is also readable as plain text for paper games.",
     },
     {
       q: "What happens to my campaign notes?",
-      a: "They're yours. They're used to generate content for your campaign, not shared with other users. Full details will be published before beta opens.",
+      a: "Yours, used for your campaign, not shared with other users. Full details before beta opens.",
     },
     {
       q: "What does it cost?",
-      a: "Free during beta for everyone on the waitlist. Pricing after that will be announced well before anyone is asked to pay.",
+      a: "Waitlist members get beta free. Later pricing will be announced well before you're asked to pay.",
     },
   ];
   return (
@@ -731,11 +717,10 @@ function Waitlist() {
       <div className="mx-auto flex max-w-3xl flex-col items-center px-5 py-24 text-center sm:px-8 sm:py-32">
         <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Get early access</p>
         <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl">
-          Spend the week thinking about the story, not the stat blocks.
+          Join the Scrye waitlist.
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-muted-foreground">
-          Early access is invite-only. Waitlist folks get in first, get it free during beta,
-          and get to shape what it does next.
+          Invite-only access. Waitlist members get in first, try beta free, and shape what comes next.
         </p>
         <WaitlistForm idPrefix="bottom" placement="bottom" />
       </div>

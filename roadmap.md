@@ -12,10 +12,10 @@ Apply the uploaded checklist in order, one numbered change at a time, checking e
 - [x] 8. Remove problem-card numbers; retain numbers on actual workflows.
 - [x] 9. Remove decorative tags; retain neutral source categories and meaningful file counts.
 - [x] 10. Turn the announcement pill into a plain waitlist link.
-- [ ] 11. Remove tinted icon tiles.
-- [ ] 12. Remove decorative icons.
+- [x] 11. Remove tinted icon tiles.
+- [x] 12. Remove decorative icons; retain source types, search, add, content categories, and sync confirmation.
 - [x] 13. Add the user-approved Scrye product trailer near the top, with playback controls and a preview image. Label it as a trailer rather than a live product recording.
-- [ ] 14. Reduce repetition while preserving every section and product fact.
-- [ ] 15. Reduce em dashes.
+- [x] 14. Tighten repeated explanations and captions while preserving all sections, product facts, and concrete examples.
+- [x] 15. Replace excess em dashes with periods, colons, and a semicolon; preserve the existing form error message.
 
-Step 13 completed using the uploaded video. Remaining refinements: 11, 12, 14, and 15; step 1 stays skipped.
+Steps 2–15 are complete and checked individually. Step 1 remains skipped at the user's request.
