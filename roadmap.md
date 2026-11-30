@@ -19,3 +19,7 @@ Apply the uploaded checklist in order, one numbered change at a time, checking e
 - [x] 15. Replace excess em dashes with periods, colons, and a semicolon; preserve the existing form error message.
 
 Steps 2–15 are complete and checked individually. Step 1 remains skipped at the user's request.
+
+## Selected security fixes
+- [x] Restrict feature request reads to their author; live database regression check passed and selected finding marked fixed.
+- [x] Restrict vote reads to their author; live database regression check passed and selected finding marked fixed.

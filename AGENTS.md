@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Reference uploaded product videos and their poster images through Lovable Assets JSON pointers, using native video controls without autoplay so playback remains visitor-controlled.
+- Feature request and vote reads are owner-scoped through database policies; no shared board currently consumes these tables, so authors must not expose one another's records.
